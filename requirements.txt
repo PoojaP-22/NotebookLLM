@@ -1,4 +1,5 @@
 ollama
+streamlit
 matplotlib
 diffusers
 numpy
@@ -10,3 +11,6 @@ sentence-transformers
 langchain
 langchain-text-splitters
 langchain-community
+torch
+transformers
+accelerate
